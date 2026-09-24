@@ -1,0 +1,6 @@
+- [仓库主页](https://github.com/sagitrs/sgstory)
+- [文档索引 docs/README.md](https://github.com/sagitrs/sgstory/blob/main/docs/README.md)
+- [引擎文档 docs/engine/](https://github.com/sagitrs/sgstory/blob/main/docs/engine/README.md)
+- [JSON 面 docs/engine/json/](https://github.com/sagitrs/sgstory/blob/main/docs/engine/json/README.md)
+- [故事仓 sgstory-books](https://github.com/sagitrs/sgstory-books)
+- [提 issue](https://github.com/sagitrs/sgstory/issues/new/choose)
